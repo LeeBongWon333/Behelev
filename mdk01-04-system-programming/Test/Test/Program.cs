@@ -53,7 +53,6 @@ namespace SimpleCalculator
                         isValid = false;
                         break;
                 }
-
                 // Вывод результата
                 if (isValid)
                 {
@@ -67,6 +66,7 @@ namespace SimpleCalculator
 
             Console.WriteLine("\nНажмите любую клавишу для выхода...");
             Console.ReadKey();
+            rtytrytryrtytrytrytrytrytryytrjuyjytjytujtyrujytrjytrjytrjytrjtyrjytr
         }
     }
 }
